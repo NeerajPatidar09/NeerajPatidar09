@@ -45,6 +45,9 @@ My goal is to demonstrate not only how to build an application, but also how to 
        height="40"
        alt="Gmail"/>
 </a> 
+  <a href="https://www.hackerrank.com/profile/neerajpatidar325" target="_blank">
+  <img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="40" height="40" alt="HackerRank" />
+</a>
 </p>
 
 ---
