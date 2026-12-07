@@ -24,16 +24,6 @@ I enjoy solving complex backend problems, improving application performance, and
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=NeerajPatidar09&theme=dark&hide_border=false&include_all_commits=false&count_private=true)
-![](https://streak-stats.demolab.com/?user=NeerajPatidar09&theme=dark&hide_border=false)
-
-## 🧠 Areas of Interest
-
-- Advanced Java and JVM fundamentals
-- Spring Boot internals and performance optimization
-- Distributed systems and event-driven architecture
-- Apache Kafka and Redis
-- System design and database architecture
-- Banking, FinTech, and RegTech applications
 
 ## 📌 Current Portfolio Focus
 
